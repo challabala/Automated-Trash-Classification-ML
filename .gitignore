@@ -1,0 +1,22 @@
+# datasets / models
+garbage_classification/
+model/
+Testimages/
+
+# numpy & big files
+*.npy
+*.npz
+*.pt
+*.h5
+*.pkl
+*.joblib
+
+# notebooks / caches
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# archives
+*.zip
+*.tar
+*.rar
